@@ -1,23 +1,23 @@
-
-{
-“name”:”Palash Bajaj”,
-“mobileNo”:”8819001308”,
-“gender”:”M”,
-“height”:”5.9”,
-“weight”:”52”,
-“email”:”palash.bajaj@hotwaxsystems.com”
-“address”:[
-	     	{
-		“streetAddress”:”52 Talai marg”,
-		“area”:”Talai Marg”,
-		“city”:”Khargone”,
-		“state”:”Madhya Pradesh”,
-		“country”:”India”,
-		“postalCode”:”451001”,
-		}
-	]
-}
-
+```json
+`{`
+`“name”:”Palash Bajaj”,`
+`“mobileNo”:”8819001308”,`
+`“gender”:”M”,`
+`“height”:”5.9”,`
+`“weight”:”52”,`
+`“email”:”palash.bajaj@hotwaxsystems.com”`
+`“address”:[`
+	     	`{`
+		`“streetAddress”:”52 Talai marg”,`
+		`“area”:”Talai Marg”,`
+		`“city”:”Khargone”,`
+		`“state”:”Madhya Pradesh”,`
+		`“country”:”India”,`
+		`“postalCode”:”451001”,`
+		`}`
+	`]`
+`}`
+```
 
 insert into party (party_id,party_type_id,status_id) values ('10000','PERSON','PARTY_ENABLED');
 
