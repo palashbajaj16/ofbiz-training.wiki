@@ -1,4 +1,5 @@
-```json
+**PARTY**
+```JSON
 `{`
 `“name”:”Palash Bajaj”,`
 `“mobileNo”:”8819001308”,`
