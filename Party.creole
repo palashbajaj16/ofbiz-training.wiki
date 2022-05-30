@@ -191,8 +191,9 @@
 	}]
 }]
 ```
+```SQL
 insert into party (party_id,party_type_id,status_id) values ('10000','PERSON','PARTY_ENABLED');
-
+```
 insert into person (party_id,first_name,last_name,birth_date,height,weight) values ('10000','Palash','Bajaj','1997-09-16',5.9,52);
 
 insert into contact_mech (contact_mech_id,contact_mech_type_id,info_string) values ('10000','EMAIL_ADDRESS','palash.bajaj@hotwaxsystems.com'),('3001','TELECOM_NUMBER',null),('3002','POSTAL_ADDRESS',null);
