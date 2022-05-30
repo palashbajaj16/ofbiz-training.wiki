@@ -1,5 +1,4 @@
-**OrderHeader**
-There are multiple types of order
+**OrderHeader**There are multiple types of order
 * SO -> [Sales Orders]
 * PO -> [Purchase Order]
 
