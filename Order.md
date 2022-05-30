@@ -1,4 +1,8 @@
 **OrderHeader**
+There are multiple types of order
+* SO -> [Sales Orders]
+* PO -> [Purchase Order]
+
 ```JSON
 [{
    "orderId": "ORD10000",
