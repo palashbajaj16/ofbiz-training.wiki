@@ -1,5 +1,6 @@
 **PARTY**
-
+A Party is any entity: individual, group, company, department, facility, vendor, or it could be a recognized group
+of parties.
 The party plays a significant role in any ERP application. Like In the ofbiz data model, a party is used in many different types.
 
 1) A person can be a party.
