@@ -38,14 +38,17 @@
     "categoryName":"Shirt"
 }]
 ```
-ProdCatalogCategory
+**ProdCatalogCategory**
+```JSON
 [{
     "prodCatalogId":"ECART_CATALOG",
     "productCategoryId":"ECART_BROWSE_ROOT",
     "prodCatalogCategoryTypeId":"PCCT_BROWSE_ROOT",
     "fromDate":"2022-06-13 00:00:00.000"
 }]
-ProductCategoryRollup
+```
+**ProductCategoryRollup**
+```JSON
 [{
     "productCategoryId":"FASHION",
     "parentProductCategoryId":"ECART_BROWSE_ROOT",
@@ -61,7 +64,9 @@ ProductCategoryRollup
     "parentProductCategoryId":"TOP",
     "fromDate":"2022-06-13 00:00:00.000"
 }]
-Product
+```
+**Product**
+```JSON
 [{
     "productId":"PES_10000",
     "productTypeId":"FINISHED_GOOD",
@@ -99,7 +104,9 @@ Product
     "isVirtual":"N",
     "isVariant":"Y"
 }]
-ProductCategoryMember
+```
+**ProductCategoryMember**
+```JSON
 [{
     "productCategoryId":"SHIRT",
     "productId":"PES_10000",
@@ -120,7 +127,9 @@ ProductCategoryMember
     "productId":"PE_10002",
     "fromDate":"2022-06-13 00:00:00.000"
 }]
-ProductAssoc
+```
+**ProductAssoc**
+```JSON
 [{
     "productId":"PES_10000",
     "productIdTo":"PE_10000",
@@ -139,7 +148,9 @@ ProductAssoc
     "productAssocTypeId":"PRODUCT_VARIANT",
     "fromDate":"2022-06-13 00:00:00.000"
 }]
-ProductFeatureAppl
+```
+**ProductFeatureAppl**
+```JSON
 [{
     "productId":"PE_10000",
     "productFeatureId":"TEXT_RED",
@@ -158,7 +169,9 @@ ProductFeatureAppl
     "productFeatureApplTypeId":"SELECTABLE_FEATURE",
     "fromDate":"2022-06-13 00:00:00.000"
 }]
-ProductPrice
+```
+**ProductPrice**
+```JSON
 [{
     "productId":"PE_10000",
     "productPriceTypeId":"DEFAULT_PRICE",
@@ -186,3 +199,4 @@ ProductPrice
     "fromDate":"2022-06-13 00:00:00.000",
     "price":"70"
 }]
+```
