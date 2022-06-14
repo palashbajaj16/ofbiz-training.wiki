@@ -1,69 +1,110 @@
-**OrderHeader**
-
-
-There are multiple types of order
-* SO -> [Sales Orders]
-* PO -> [Purchase Order]
-
+**Order Header**
 ```JSON
 [{
-   "orderId": "ORD10000",
-   "orderTypeId": "PURCHASE_ORDER",
-   "salesChannelEnumId": "UNKNWN_SALES_CHANNEL",
-   "statusId": "ORDER_APPROVED",
-   "currencyUom": "USD",
-   "remainingSubTotal": "58",
-   "grandTotal": "58"
-},
-{
-   "orderId": "ORD10001",
-   "orderTypeId": "PURCHASE_ORDER",
-   "salesChannelEnumId": "UNKNWN_SALES_CHANNEL",
-   "statusId": "ORDER_APPROVED",
-   "currencyUom": "USD",
-   "remainingSubTotal": "110",
-   "grandTotal": "110"
-},
-{
-   "orderId": "ORD10002",
-   "orderTypeId": "PURCHASE_ORDER",
-   "salesChannelEnumId": "UNKNWN_SALES_CHANNEL",
-   "statusId": "ORDER_APPROVED",
-   "currencyUom": "USD",
-   "remainingSubTotal": "100",
-   "grandTotal": "100"
+    "orderId":"ORDER_1",
+    "orderTypeId":"SALES_ORDER",
+    "orderDate":"2021-10-25 09:00:00",
+    "priority":"0", 
+    "entryDate":"2021-10-25 09:00:00",
+    "statusId":"ORDER_APPROVED", 
+    "currencyUom":"USD",
+    "originFacilityId":"WAREHOUSE_1", 
+    "productStoreId":"9000", 
+    "remainingSubTotal":"10,000", 
+    "grandTotal":"10,000"
 }]
 ```
 **OrderItem**
 ```JSON
 [{
-    "orderId": "ORD10000",
-    "orderItemSeqId": "10000",
-    "orderItemTypeId": "PRODUCT_ORDER_ITEM",
-    "productId": "PRO10000",
-    "supplierProductId": "PRO10000",
-    "quantity": "1",
-    "unitPrice": "100",
-    "statusId": "ITEM_APPROVED"
+    "orderId":"ORDER_1",
+    "orderItemSeqId":"00001",
+    "orderItemTypeId":"PRODUCT_ORDER_ITEM",
+    "productId":"P_RED_SHIRT",
+    "prodCatelogId":"DemoCatelog",
+    "quantity":"500",
+    "selectedAmount":"0",
+    "unitPrice":"500",
+    "itemDescription":"Shirt",
+    "statusId":"ITEM_CREATED",
 },
 {
-    "orderId": "ORD10000",
-    "orderItemSeqId": "10001",
-    "orderItemTypeId": "PRODUCT_ORDER_ITEM",
-    "productId": "PRO10001",
-    "supplierProductId": "PRO10001",
-    "quantity": "1",
-    "unitPrice": "100",
-    "statusId": "ITEM_APPROVED"
+    "orderId":"ORDER_1",
+    "orderItemSeqId":"00002",
+    "orderItemTypeId":"PRODUCT_ORDER_ITEM", 
+    "productId":"P_BLACK_PANT",
+    "prodCatelogId":"DemoCatelog",
+    "quantity":"500",
+    "selectedAmount":"0",
+    "unitPrice":"500", 
+    "itemDescription":"Pant",
+    "statusId":"ITEM_CREATED",
+}]
+```
+**OrderItemShipGroup**
+```JSON
+[{
+    "orderId":"ORDER_1",
+    "shipGroupSeqId":"00002",
+    "shipmentMethodTypeId":"STANDARD",
+    "carrierRoleTypeId":"CARRIER",
+    "facilityId":"WAREHOUSE_1",
+    "contactMechId":"10031"
+}]
+```
+**OrderItemShipGroupAssoc**
+```JSON
+[{
+    "orderId":"ORDER_1",
+    "orderItemSeqId":"00001",
+    "shipGroupSeqId":"00002",
+    "quantity":"500"
 },
 {
-    "orderId": "ORD10000",
-    "orderItemSeqId": "10002",
-    "orderItemTypeId": "PRODUCT_ORDER_ITEM",
-    "productId": "PRO10002",
-    "supplierProductId": "PRO10002",
-    "quantity": "1",
-    "unitPrice": "100",
-    "statusId": "ITEM_APPROVED"
+    "orderId":"ORDER_1",
+    "orderItemSeqId":"00002",
+    "shipGroupSeqId":"00002",
+    "quantity":"500"
+}]
+```
+**OrderContactMech**
+```JSON
+[{
+    "orderId":"ORDER_1",
+    "contactMechPurposeTypeId":"SHIPPING_LOCATION",
+    "contactMechId":"10031"
+}
+{
+    "orderId":"ORDER_1",
+    "contactMechPurposeTypeId":"BILLING_LOCATION",
+    "contactMechId":"10031"
+}]
+```
+**OrderRole**
+```JSON
+[{
+    "orderId":"ORDER_1",
+    "partyId":"Company",
+    "roleTypeId":"BILL_FROM_VENDOR"
+},
+{
+    "orderId":"ORDER_1",
+    "partyId":"DEMO_SURIYA",
+    "roleTypeId":"BILL_TO_CUSTOMER"
+},
+{
+    "orderId":"ORDER_1",
+    "partyId":"DEMO_SURIYA",
+    "roleTypeId":"SHIP_TO_CUSTOMER"
+},
+{
+    "orderId":"ORDER_1",
+    "partyId":"DEMO_SURIYA",
+    "roleTypeId":"END_USER_CUSTOMER"
+},
+{
+    "orderId":"ORDER_1",
+    "partyId":"DEMO_SURIYA",
+    "roleTypeId":"PLACING_CUSTOMER"
 }]
 ```
