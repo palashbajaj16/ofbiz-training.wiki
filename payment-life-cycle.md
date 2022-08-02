@@ -1,8 +1,4 @@
-
-
-
-
-
+## **payment life cycle**
 
 * Customer (The Cardholder initiates a purchase)
 
