@@ -1,4 +1,4 @@
-**PARTY**
+# **PARTY**
 
 A Party is any entity: individual, group, company, department, facility, vendor, or it could be a recognized group
 of parties.
@@ -8,6 +8,27 @@ The party plays a significant role in any ERP application. Like In the ofbiz dat
 
 2) A Group of parties is also a party that is called a party group
 
+**EXAMPLE DATA**
+```JSON
+[{
+  "name": "Palash Bajaj",
+  "mobileNo": "8819001308",
+  "gender": "M",
+  "height": "5.9",
+  "weight": "52",
+  "email": "palash.bajaj@hotwaxsystems.com"
+  "address":[{
+	"streetAddress": "52 Talai marg",
+	"area": "Talai Marg",
+	"city": "Khargone",
+	"state": "Madhya Pradesh",
+	"country": "India",
+	"postalCode":"451001",
+	}]
+}]
+```
+# **PARTY JSON DATA IN OFBIZ**
+**PARTY**
 ```JSON
 [{
     "partyId": "10000",
@@ -182,24 +203,9 @@ The party plays a significant role in any ERP application. Like In the ofbiz dat
     "fromDate": "2018-04-25 12:42:36.304"
 }]
 ```
-```JSON
-[{
-  "name": "Palash Bajaj",
-  "mobileNo": "8819001308",
-  "gender": "M",
-  "height": "5.9",
-  "weight": "52",
-  "email": "palash.bajaj@hotwaxsystems.com"
-  "address":[{
-	"streetAddress": "52 Talai marg",
-	"area": "Talai Marg",
-	"city": "Khargone",
-	"state": "Madhya Pradesh",
-	"country": "India",
-	"postalCode":"451001",
-	}]
-}]
-```
+
+
+# **PARTY SQL QUERY**
 ```SQL
 insert into party (party_id,party_type_id,status_id) values ('10000','PERSON','PARTY_ENABLED');
 ```
@@ -210,7 +216,7 @@ insert into person (party_id,first_name,last_name,birth_date,height,weight) valu
 insert into contact_mech (contact_mech_id,contact_mech_type_id,info_string) values ('10000','EMAIL_ADDRESS','palash.bajaj@hotwaxsystems.com'),('3001','TELECOM_NUMBER',null),('3002','POSTAL_ADDRESS',null);
 ```
 ```SQL
-insert into postal_address (contact_mech_id,to_name,attn_name,address1,address2,house_number,city,postal_code,country_geo_id,state_province_geo_id) values ('10000','palash bajaj’,'Talai marg',52,'Khargone','451001','IND','IN-MP');
+insert into postal_address (contact_mech_id,to_name,attn_name,address1,address2,house_number,city,postal_code,country_geo_id,state_province_geo_id) values ('10000','palash bajaj’,'Talai marge,52,'Khargone','451001','IND','IN-MP');
 ```
 ```SQL
 insert into party_contact_mech (party_id,contact_mech_id,from_date) values ('10000','10000','2022-04-10 00:00:00');
