@@ -1,3 +1,7 @@
+## **payment**
+
+A payment gateway is a mechanism that reads and transfers payment information from a customer to a merchant’s bank account. Its job is to capture the data, ensure funds are available, and get a merchant paid.
+
 ## **payment life cycle**
 
 * Customer (The Cardholder initiates a purchase)
@@ -19,3 +23,11 @@
 * Merchent (the merchant accepts the tranction)
 
 * Customer (the cardholder receives the purchased items or services)
+
+## **Payment Gateways**
+
+* PayPal
+* Amazon Pay
+* Skrill
+* Stripe
+* 2Checkout
