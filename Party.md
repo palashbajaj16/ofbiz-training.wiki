@@ -8,7 +8,7 @@ The party plays a significant role in any ERP application. Like In the ofbiz dat
 
 2) A Group of parties is also a party that is called a party group
 
-**EXAMPLE DATA**
+# **EXAMPLE DATA**
 ```JSON
 [{
   "name": "Palash Bajaj",
