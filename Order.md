@@ -108,3 +108,7 @@
     "roleTypeId":"PLACING_CUSTOMER"
 }]
 ```
+
+```SQL
+insert into orderHeader ("orderId","orderTypeId","orderDate","priority","statusId","currencyUom","originFacilityId",productStoreId,remainingSubTotal,grandTotal)
+```
