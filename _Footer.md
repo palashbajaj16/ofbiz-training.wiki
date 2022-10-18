@@ -19,3 +19,6 @@
 *  [Product](https://github.com/palashbajaj16/ofbiz-training/wiki/Product#product)
 *  [Product EXAMPLE DATA](https://github.com/palashbajaj16/ofbiz-training/wiki/Product#example-data)
 *  [Product JSON DATA IN OFBIZ](https://github.com/palashbajaj16/ofbiz-training/wiki/Product#product-json-data-in-ofbiz)
+*  [many-to-many](https://github.com/palashbajaj16/ofbiz-training/wiki/many-to-many-relationship#many-to-many)
+*  [many-to-many in Ofbiz](https://github.com/palashbajaj16/ofbiz-training/wiki/many-to-many-relationship#many-to-many-in-ofbiz)
+*  [Example](https://github.com/palashbajaj16/ofbiz-training/wiki/many-to-many-relationship#example)
