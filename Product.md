@@ -1,3 +1,19 @@
+# Product
+
+A product is an item offered for sale. A product can be a service or an item. It can be physical or in virtual or cyber form. Every product is made at a cost and sold at a price. The price that can be charged depends on the market, the quality, the marketing and the segment that is targeted.
+
+# EXAMPLE DATA
+```JSON
+[{
+    "productId":"123212",
+    "productName":"Demo Product",
+    "price":"100.00",
+    "catalog":"My Catalog",
+    "category":"Fashion"
+}]
+```
+# Product JSON DATA IN OFBIZ
+
 **ProdCatalog**
 ```JSON
 [{
