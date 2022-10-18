@@ -16,3 +16,6 @@
 *  [Agile](https://github.com/palashbajaj16/ofbiz-training/wiki/Agile#agile)
 *  [benefits of the Agile method](https://github.com/palashbajaj16/ofbiz-training/wiki/Agile#benefits-of-the-agile-method)
 *  [Agile Example](https://github.com/palashbajaj16/ofbiz-training/wiki/Agile#example)
+*  [Product](https://github.com/palashbajaj16/ofbiz-training/wiki/Product#product)
+*  [Product EXAMPLE DATA](https://github.com/palashbajaj16/ofbiz-training/wiki/Product#example-data)
+*  [Product JSON DATA IN OFBIZ](https://github.com/palashbajaj16/ofbiz-training/wiki/Product#product-json-data-in-ofbiz)
