@@ -5,7 +5,7 @@ The Agile method works in ongoing sprints of project planning and execution, ena
 # benefits of the Agile method
 
 * **Continuous customer contact**
-* **The ability to adapt **
+* **The ability to adapt**
 * **Faster delivery**
 * **Lower project risk**
 * **Ongoing innovation**
