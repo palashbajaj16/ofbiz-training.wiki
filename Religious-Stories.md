@@ -1,4 +1,4 @@
-# story of Satyanarayan Bhagwan
+# Story of Satyanarayan Bhagwan
 
 **Moral of the story**
 
