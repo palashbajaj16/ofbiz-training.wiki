@@ -22,3 +22,5 @@
 *  [many-to-many](https://github.com/palashbajaj16/ofbiz-training/wiki/many-to-many-relationship#many-to-many)
 *  [many-to-many in Ofbiz](https://github.com/palashbajaj16/ofbiz-training/wiki/many-to-many-relationship#many-to-many-in-ofbiz)
 *  [Example](https://github.com/palashbajaj16/ofbiz-training/wiki/many-to-many-relationship#example)
+*  [Religious-Stories](https://github.com/palashbajaj16/ofbiz-training/wiki/Religious-Stories)
+*  [Story of Satyanarayan Bhagwan](https://github.com/palashbajaj16/ofbiz-training/wiki/Religious-Stories#story-of-satyanarayan-bhagwan)
