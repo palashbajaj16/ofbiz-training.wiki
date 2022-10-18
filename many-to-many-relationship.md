@@ -2,11 +2,7 @@
 
 A many-to-many relationship occurs when multiple records in a table are associated with multiple records in another table.
 
-|        |        |
-|------- |--------|
-|        |        |
-t1     assoc      t2
-      (t1+t2)
+|---t1---|    ------        |---t1+(assoc)+t2---|    ------      |---t2---| 
 
 # many-to-many in Ofbiz
 
