@@ -116,3 +116,6 @@
 ```SQL
 insert into orderHeader (orderId , orderTypeId, orderDate , priority, statusId, currencyUom, originFacilityId, productStoreId, remainingSubTotal, grandTotal) valus ('ORDER_1', 'SALES_ORDER', '2021-10-25 09:00:00', '0', '2021-10-25 09:00:00', 'ORDER_APPROVED', 'USD', 'WAREHOUSE_1', '9000', '10,000', '10,000');
 ```
+
+```SQL
+select * from orderHeader where orderId = "ORDER_1";
