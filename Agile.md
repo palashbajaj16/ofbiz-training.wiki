@@ -12,7 +12,7 @@ The Agile method works in ongoing sprints of project planning and execution, ena
 
 # Example
 
-* JIRA Agile
+JIRA Agile
 
 
 The JIRA Agile tool adds a layer for agile project management that interacts with the other major tools from Atlassian. The team creates a list of project tasks with a tool called Confluence and then tracks them on an interactive Kanban board that developers can update as they work. The Kanban boards become the center of everyone's focus in planning how to attack the code.
