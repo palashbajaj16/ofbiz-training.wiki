@@ -10,4 +10,13 @@ In general, an attribute is a property or characteristic. In using or programmin
       |               |                |
 |First_name|    |middle_name|     |Last_name|
 
+## **Attribute in Ofbiz**
+
+we have used multiple attribute tables in ofbiz 
+
+*Example*
+
+* PartyAttribute
+* ProductAttribute
+* OrderAttribute
 
