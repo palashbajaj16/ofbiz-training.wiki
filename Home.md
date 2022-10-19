@@ -1,5 +1,6 @@
 *  [Attribute](https://github.com/palashbajaj16/ofbiz-training/wiki/Attribute#attribute)   
 *  [Attribute Example](https://github.com/palashbajaj16/ofbiz-training/wiki/Attribute#example)
+*  [Attribute in Ofbiz](https://github.com/palashbajaj16/ofbiz-training/wiki/Attribute#attribute-in-ofbiz)
 *  [Enumeration](https://github.com/palashbajaj16/ofbiz-training/wiki/Enumeration#enumeration)
 *  [Enumeration in Ofbiz](https://github.com/palashbajaj16/ofbiz-training/wiki/Enumeration#enumeration-in-ofbiz)
 *  [Order](https://github.com/palashbajaj16/ofbiz-training/wiki/Order#order)
